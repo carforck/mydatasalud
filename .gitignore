@@ -39,3 +39,16 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Datos personales de salud: NUNCA versionar
+/src/data/seed.ts
+.env*.local
+!.env.example
+
+# Capturas/informes de prueba (pueden tener datos personales)
+/*.png
+/*.pdf
+/src/data/eps.json
+
+# Documentos médicos originales (solo locales)
+/privado/

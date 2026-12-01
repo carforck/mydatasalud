@@ -1,26 +1,321 @@
 @import "tailwindcss";
 
+/* ─── Sistema de diseño DataSalud ───────────────────────────────────────────
+   Minimalista tipo iOS/macOS: neutros cálidos, UN acento (salvia), mucho aire.
+   Sin degradados morados, sin destellos, sin "look IA".
+   Usa SIEMPRE estos tokens (bg-surface, text-muted, border-line, text-accent…),
+   nunca colores sueltos de Tailwind (bg-blue-500, etc.).
+
+   Tema: <html data-theme="light|dark">. Sin atributo = sigue al sistema.
+   El script inline de layout.tsx (src/lib/tema.ts) lo fija antes de pintar. */
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  color-scheme: light;
+  --bg: #f6f5f2;
+  --surface: #ffffff;
+  --surface-2: #f0efeb;
+  --line: #e6e4df;
+  --ink: #1d1d1f;
+  --muted: #6e6e73;
+  --faint: #a1a1a6;
+  --accent: #3f7a5f;        /* salvia */
+  --accent-soft: #e5efe9;
+  --warn: #b7791f;
+  --warn-soft: #f8eedb;
+  --danger: #c0392b;
+  --danger-soft: #f8e3e0;
+  --info: #3b6ea8;
+  --info-soft: #e3ecf6;
+  --chart-1: #3f7a5f;
+  --chart-2: #3b6ea8;
+  --chart-3: #b7791f;
+  --chart-4: #8a6fb0;
+  --shadow: 0 1px 2px rgb(0 0 0 / 0.04), 0 4px 16px rgb(0 0 0 / 0.04);
+  /* Velo detrás de hojas modales y sombra de elementos flotantes. */
+  --scrim: rgb(20 20 18 / 0.32);
+  --float-shadow: 0 8px 32px rgb(0 0 0 / 0.10), 0 1px 3px rgb(0 0 0 / 0.06);
+  /* Vidrio: luz del borde superior y reflejo. */
+  --glass-edge: rgb(255 255 255 / 0.75);
+  --glass-shine: rgb(255 255 255 / 0.55);
+  --glass-tint: 62%;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+/* Oscuro: superficies que "suben" se aclaran un poco; sombras más densas. */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0e0e0f;
+  --surface: #1c1c1e;
+  --surface-2: #2a2a2d;
+  --line: #333336;
+  --ink: #f5f5f7;
+  --muted: #a8a8ad;
+  --faint: #737378;
+  --accent: #6fb592;
+  --accent-soft: #1f3329;
+  --warn: #e0a84a;
+  --warn-soft: #3a2e18;
+  --danger: #ef7a6c;
+  --danger-soft: #3d2220;
+  --info: #79a8de;
+  --info-soft: #1d2a3a;
+  --chart-1: #6fb592;
+  --chart-2: #79a8de;
+  --chart-3: #e0a84a;
+  --chart-4: #b49ad6;
+  --shadow: 0 1px 2px rgb(0 0 0 / 0.35), 0 8px 24px rgb(0 0 0 / 0.28);
+  --scrim: rgb(0 0 0 / 0.55);
+  --float-shadow: 0 10px 36px rgb(0 0 0 / 0.5), 0 1px 3px rgb(0 0 0 / 0.4);
+  --glass-edge: rgb(255 255 255 / 0.14);
+  --glass-shine: rgb(255 255 255 / 0.07);
+  --glass-tint: 66%;
 }
 
 @media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #0e0e0f;
+    --surface: #1c1c1e;
+    --surface-2: #2a2a2d;
+    --line: #333336;
+    --ink: #f5f5f7;
+    --muted: #a8a8ad;
+    --faint: #737378;
+    --accent: #6fb592;
+    --accent-soft: #1f3329;
+    --warn: #e0a84a;
+    --warn-soft: #3a2e18;
+    --danger: #ef7a6c;
+    --danger-soft: #3d2220;
+    --info: #79a8de;
+    --info-soft: #1d2a3a;
+    --chart-1: #6fb592;
+    --chart-2: #79a8de;
+    --chart-3: #e0a84a;
+    --chart-4: #b49ad6;
+    --shadow: 0 1px 2px rgb(0 0 0 / 0.35), 0 8px 24px rgb(0 0 0 / 0.28);
+    --scrim: rgb(0 0 0 / 0.55);
+    --float-shadow: 0 10px 36px rgb(0 0 0 / 0.5), 0 1px 3px rgb(0 0 0 / 0.4);
+    --glass-edge: rgb(255 255 255 / 0.14);
+    --glass-shine: rgb(255 255 255 / 0.07);
+    --glass-tint: 66%;
   }
 }
 
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-line: var(--line);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-faint: var(--faint);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-warn: var(--warn);
+  --color-warn-soft: var(--warn-soft);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+  --color-info: var(--info);
+  --color-info-soft: var(--info-soft);
+  --color-scrim: var(--scrim);
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", var(--font-inter), system-ui, sans-serif;
+  --font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", var(--font-inter), system-ui, sans-serif;
+  --radius-card: 20px;
+  --shadow-card: var(--shadow);
+  --shadow-float: var(--float-shadow);
+}
+
+/* Curva tipo resorte (rebote mínimo) para transiciones CSS. */
+:root {
+  --spring: linear(0, 0.009, 0.035 2.1%, 0.141 4.4%, 0.723 12.9%, 0.938 16.7%, 1.017 19.4%, 1.067, 1.089 24.8%, 1.085 27.3%, 1.024 35.6%, 1.003 41.1%, 0.996 49.6%, 1);
+  --ios-ease: cubic-bezier(0.32, 0.72, 0, 1);
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  overscroll-behavior-x: none;
+}
+html[data-scroll-behavior="smooth"] { scroll-behavior: smooth; }
+
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  letter-spacing: -0.01em;
+  -webkit-tap-highlight-color: transparent;
+}
+
+a, button, [role="button"], label, summary, input, select, textarea {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Evita el zoom automático de iOS al enfocar campos: ≥16px en móvil.
+   (Sin capa a propósito: gana a las utilidades text-[15px] de Tailwind.) */
+@media (max-width: 767px) {
+  input:not([type="checkbox"]):not([type="radio"]):not([type="range"]), select, textarea {
+    font-size: max(16px, 1em);
+  }
+}
+
+/* Números con ancho fijo: las métricas no "bailen". */
+.tabular { font-variant-numeric: tabular-nums; }
+
+::selection { background: var(--accent-soft); }
+
+/* Respuesta táctil: escala sutil al presionar. */
+.tactil {
+  transition: transform 180ms var(--ios-ease), opacity 180ms var(--ios-ease), background-color 180ms ease;
+  -webkit-user-select: none;
+  user-select: none;
+}
+.tactil:active { transform: scale(0.96); }
+
+/* ─── Liquid Glass (solo elementos flotantes; nunca en tarjetas de contenido) ── */
+.glass,
+.glass-strong {
+  isolation: isolate;
+  background: color-mix(in srgb, var(--surface) var(--glass-tint), transparent);
+  -webkit-backdrop-filter: blur(22px) saturate(180%);
+  backdrop-filter: blur(22px) saturate(180%);
+  box-shadow:
+    inset 0 1px 0 0 var(--glass-edge),
+    inset 0 0 0 0.5px color-mix(in srgb, var(--ink) 8%, transparent),
+    var(--float-shadow);
+}
+.glass-strong {
+  background: color-mix(in srgb, var(--surface) calc(var(--glass-tint) + 10%), transparent);
+  -webkit-backdrop-filter: blur(28px) saturate(190%);
+  backdrop-filter: blur(28px) saturate(190%);
+}
+/* Reflejo especular: luz suave arriba-izquierda que se desvanece. */
+.glass::before,
+.glass-strong::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  pointer-events: none;
+  background:
+    radial-gradient(120% 60% at 20% 0%, var(--glass-shine), transparent 60%),
+    linear-gradient(180deg, var(--glass-shine), transparent 40%);
+  opacity: 0.7;
+}
+/* Vidrio teñido con el acento (botón de acción principal). */
+.glass.glass-acento {
+  background: color-mix(in srgb, var(--accent) 90%, transparent);
+  color: var(--bg);
+  box-shadow:
+    inset 0 1px 0 0 rgb(255 255 255 / 0.35),
+    0 6px 20px color-mix(in srgb, var(--accent) 35%, transparent);
+}
+/* Gota de vidrio: indicador activo de la tab bar. */
+.gota {
+  background: color-mix(in srgb, var(--ink) 7%, transparent);
+  box-shadow:
+    inset 0 1px 0 0 var(--glass-edge),
+    inset 0 0 0 0.5px color-mix(in srgb, var(--ink) 6%, transparent);
+}
+/* Vidrio sin sombra exterior (barras pegadas a un borde). */
+.glass-flat { box-shadow: inset 0 -0.5px 0 0 var(--line); }
+
+/* Refracción con feDisplacementMap omitida a propósito: solo Chromium la soporta y
+   en Safari puede anular el blur. El material se ve bien en todos los motores sin ella. */
+
+@media (prefers-reduced-transparency: reduce) {
+  .glass,
+  .glass-strong {
+    background: var(--surface);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+  .glass::before,
+  .glass-strong::before { display: none; }
+}
+
+/* ─── Barra lateral colapsable (escritorio). Controlada por html[data-nav]. ── */
+.barra-lateral {
+  width: 240px;
+  transition: width 520ms var(--spring), margin 520ms var(--spring), height 520ms var(--spring), border-radius 300ms ease;
+}
+/* Colapsada: riel de vidrio flotante separado de los bordes. */
+html[data-nav="mini"] .barra-lateral {
+  width: 68px;
+  margin: 12px 0 12px 12px;
+  height: calc(100dvh - 24px);
+  top: 12px;
+  border-radius: 24px;
+  border-color: transparent;
+  background: color-mix(in srgb, var(--surface) var(--glass-tint), transparent);
+  -webkit-backdrop-filter: blur(22px) saturate(180%);
+  backdrop-filter: blur(22px) saturate(180%);
+  box-shadow: inset 0 1px 0 0 var(--glass-edge), inset 0 0 0 0.5px color-mix(in srgb, var(--ink) 8%, transparent), var(--float-shadow);
+}
+@media (prefers-reduced-transparency: reduce) {
+  html[data-nav="mini"] .barra-lateral { background: var(--surface); backdrop-filter: none; -webkit-backdrop-filter: none; }
+}
+.barra-lateral .nav-etiqueta {
+  transition: opacity 220ms ease;
+  white-space: nowrap;
+}
+html[data-nav="mini"] .barra-lateral .nav-etiqueta { opacity: 0; pointer-events: none; }
+html[data-nav="mini"] .barra-lateral .solo-expandida { display: none; }
+html:not([data-nav="mini"]) .barra-lateral .solo-mini { display: none; }
+
+/* ─── Carga estilo iOS ──────────────────────────────────────────────────── */
+.ios-spinner {
+  position: relative;
+  display: inline-block;
+  color: inherit;
+}
+.ios-spinner > span {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  width: 9%;
+  height: 28%;
+  margin-left: -4.5%;
+  border-radius: 999px;
+  background: currentColor;
+  transform-origin: 50% 178%;
+  animation: ios-spinner 1s linear infinite;
+  opacity: 0.15;
+}
+@keyframes ios-spinner {
+  0% { opacity: 0.85; }
+  100% { opacity: 0.15; }
+}
+
+.skeleton {
+  position: relative;
+  overflow: hidden;
+  background: var(--surface-2);
+}
+.skeleton::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  transform: translateX(-100%);
+  background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--surface) 55%, transparent), transparent);
+  animation: shimmer 1.6s var(--ios-ease) infinite;
+}
+@keyframes shimmer { to { transform: translateX(100%); } }
+
+/* Splash inicial: se retira solo tras unos segundos aunque falle el JS. */
+.splash { animation: splash-fuera 0.3s ease 4s forwards; }
+@keyframes splash-fuera { to { opacity: 0; visibility: hidden; } }
+
+@media (prefers-reduced-motion: reduce) {
+  html[data-scroll-behavior="smooth"] { scroll-behavior: auto; }
+  .barra-lateral { transition: none; }
+  .skeleton::after { animation: none; display: none; }
+  .ios-spinner > span { animation-duration: 2s; }
+  .tactil:active { transform: none; opacity: 0.7; }
+}
+
+@media print {
+  body { background: #fff; color: #000; }
+  .no-print { display: none !important; }
 }

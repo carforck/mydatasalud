@@ -1,0 +1,82 @@
+/* Estilos de impresión A4 del informe de consulta (CSS global con prefijo ds-informe;
+   los CSS Modules no se procesan con la regla de Turbopack de next.config.ts). */
+
+.ds-informe-hoja {
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+.ds-informe-seccion > div:first-child,
+.ds-informe-seccion h3 {
+  break-after: avoid;
+  page-break-after: avoid;
+}
+
+.ds-informe-grafica {
+  break-inside: avoid;
+}
+
+.ds-informe-fila {
+  break-inside: avoid;
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 14mm 14mm 16mm;
+  }
+
+  /* Paleta clara fija para papel, aunque el sistema esté en modo oscuro. */
+  .ds-informe-hoja {
+    --bg: #ffffff;
+    --surface: #ffffff;
+    --surface-2: #f3f3f1;
+    --line: #dcdad5;
+    --ink: #111111;
+    --muted: #555559;
+    --faint: #8a8a8f;
+    --accent: #2f6a4f;
+    --accent-soft: #e5efe9;
+    --warn: #8f5d12;
+    --warn-soft: #f8eedb;
+    --danger: #b0281b;
+    --danger-soft: #f8e3e0;
+    --info: #2f5f96;
+    --info-soft: #e3ecf6;
+    --chart-1: #3f7a5f;
+    --chart-2: #3b6ea8;
+    --chart-3: #b7791f;
+    --chart-4: #8a6fb0;
+    --shadow: none;
+    background: #fff;
+    color: var(--ink);
+    font-size: 10.5pt;
+    max-width: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    /* Chromium ignora los saltos de página dentro de contenedores flex: en papel, flujo de bloque. */
+    display: block !important;
+  }
+
+  .ds-informe-hoja > * + * {
+    margin-top: 5mm;
+  }
+
+  /* Salto de página antes de las secciones extensas. */
+  .ds-informe-salto {
+    break-before: page;
+    page-break-before: always;
+  }
+
+  /* Las secciones animan al entrar en pantalla: al imprimir deben verse todas. */
+  .ds-informe-seccion {
+    opacity: 1 !important;
+    transform: none !important;
+    box-shadow: none !important;
+    margin-bottom: 6mm;
+  }
+
+  .ds-informe-pie {
+    break-inside: avoid;
+  }
+}

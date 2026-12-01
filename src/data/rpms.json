@@ -1,0 +1,1852 @@
+{
+  "meta": {
+    "fechaCorte": "2026-12-01",
+    "alcance": "RPMS Colombia (Res. 3280/2018 mod. Res. 276/2019) momentos Juventud y Adultez, sexo masculino; controles crónicos HTA, obesidad, prediabetes",
+    "notas": [
+      "edadMax es inclusiva (años cumplidos)",
+      "enConsulta=true: se realiza dentro de la consulta de valoración integral, no es una cita aparte",
+      "estatusFuente='proyecto' = proyecto de resolución RIAS CCVM 2022, no adoptado (no confirmado)",
+      "CUPS de laboratorio de la 3280 sin denominación oficial verificada; ver Dudas en rpms_investigacion.md",
+      "momento 'juventud_adultez' = aplica a ambos momentos (18–59)"
+    ],
+    "fuentes": {
+      "res3280": "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/DE/DIJ/resolucion-3280-de-2018.pdf",
+      "res276": "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/DE/DIJ/resolucion-276-de-2019.pdf",
+      "normogramaSupersalud": "https://normograma.supersalud.gov.co/compilacion/docs/resolucion_minsaludps_3280_2018.htm",
+      "pai2026": "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/PP/PAI/lineamientos-gestion-administracion-pai-2026.pdf",
+      "influenza2025": "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/PP/ET/lineamientos-tecnicos-operativos-vacunacion-influenza-estacional-cepa-sur-2025.pdf",
+      "paiBogota": "https://www.saludcapital.gov.co/Su_Gesi/Fichas_T/PAI.pdf",
+      "gpcHta2025": "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/DE/CA/gpc-actualizacion-parcial-hta-primaria-vps.pdf",
+      "gpcHta2013": "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/INEC/IETS/GPC_Completa_HTA.pdf",
+      "proyectoCcvm": "https://www.redjurista.com/Compilaciones2018/tablas_ProyectosNormas/2022/04/07/pr_msps_0028aj_2022.pdf",
+      "anexoCcvmSecundario": "https://consultorsalud.com/wp-content/uploads/2022/04/lineamientos-RIA-cardiovascular.pdf",
+      "gpcObesidad": "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/DE/CA/gpc-profesionales-sobrepeso-obesidad-adultos.pdf",
+      "gpcDm2": "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/DE/CA/gpc-profesionales-diabetes-mellitus-tipo2-poblacion-mayor-18-anos.pdf"
+    }
+  },
+  "intervenciones": [
+    {
+      "id": "juv-med-18-23",
+      "momento": "juventud",
+      "nombre": "Atención en salud por medicina general o medicina familiar (valoración integral)",
+      "categoria": "valoracion_integral",
+      "sexo": "ambos",
+      "edadMin": 18,
+      "edadMax": 23,
+      "frecuencia": {
+        "tipo": "unica"
+      },
+      "responsable": "Medicina general o especialista en medicina familiar",
+      "fuente": "Res. 3280/2018 MinSalud Anexo I Cuadro 4 p.57; Res. 276/2019 MinSalud num. 4.4",
+      "cita": "X en rango 18–23 (Cuadro 4). 'Esta atención se realizará a través de una consulta por profesional en medicina general o especialista en medicina familiar' (Res. 276/2019)",
+      "criterio": "Una consulta en el rango 18–23 años",
+      "cups": [
+        "890201"
+      ]
+    },
+    {
+      "id": "juv-med-24-28",
+      "momento": "juventud",
+      "nombre": "Atención en salud por medicina general o medicina familiar (valoración integral)",
+      "categoria": "valoracion_integral",
+      "sexo": "ambos",
+      "edadMin": 24,
+      "edadMax": 28,
+      "frecuencia": {
+        "tipo": "unica"
+      },
+      "responsable": "Medicina general o especialista en medicina familiar",
+      "fuente": "Res. 3280/2018 MinSalud Anexo I Cuadro 4 p.57; Res. 276/2019 MinSalud art.1 (progresividad 24–44 años)",
+      "cita": "X en rango 24–28 (Cuadro 4)",
+      "criterio": "Una consulta en el rango 24–28 años",
+      "cups": [
+        "890201"
+      ]
+    },
+    {
+      "id": "juv-odonto",
+      "momento": "juventud",
+      "nombre": "Atención en salud bucal por profesional de odontología",
+      "categoria": "salud_bucal",
+      "sexo": "ambos",
+      "edadMin": 18,
+      "edadMax": 28,
+      "frecuencia": {
+        "tipo": "cada_n_anios",
+        "n": 2
+      },
+      "responsable": "Profesional en odontología",
+      "fuente": "Res. 3280/2018 MinSalud Cuadro 4 p.57",
+      "cita": "'Una vez cada dos años'",
+      "cups": [
+        "890203"
+      ]
+    },
+    {
+      "id": "juv-profilaxis",
+      "momento": "juventud",
+      "nombre": "Profilaxis y remoción de placa bacteriana",
+      "categoria": "salud_bucal",
+      "sexo": "ambos",
+      "edadMin": 18,
+      "edadMax": 28,
+      "frecuencia": {
+        "tipo": "anual"
+      },
+      "responsable": "Odontología o técnico auxiliar en salud oral",
+      "fuente": "Res. 3280/2018 MinSalud Cuadro 4 p.61; Anexo II num. 7.6.1 p.162",
+      "cita": "'1 vez cada año' / 'Juventud: Anualmente'",
+      "cups": [
+        "997310"
+      ]
+    },
+    {
+      "id": "juv-detartraje",
+      "momento": "juventud",
+      "nombre": "Detartraje supragingival",
+      "categoria": "salud_bucal",
+      "sexo": "ambos",
+      "edadMin": 18,
+      "edadMax": 28,
+      "frecuencia": {
+        "tipo": "segun_riesgo"
+      },
+      "responsable": "Odontología o técnico auxiliar en salud oral (supervisado)",
+      "fuente": "Res. 3280/2018 MinSalud Cuadro 4 p.61; Res. 276/2019 MinSalud num. 7.6.4",
+      "cita": "'Según necesidad'; 'de acuerdo al criterio clínico del profesional de odontología'",
+      "criterio": "Presencia de depósitos calcificados o manchas extrínsecas",
+      "cups": [
+        "997301"
+      ]
+    },
+    {
+      "id": "juv-rcv-escalas",
+      "momento": "juventud",
+      "nombre": "Valoración del riesgo cardiovascular y metabólico (Finnish Risk Score + tablas OMS) con peso, talla, IMC y perímetro de cintura",
+      "categoria": "riesgo_cardiometabolico",
+      "sexo": "ambos",
+      "edadMin": 18,
+      "edadMax": 28,
+      "frecuencia": {
+        "tipo": "segun_riesgo"
+      },
+      "responsable": "Medicina general o especialista en medicina familiar",
+      "fuente": "Res. 3280/2018 MinSalud Anexo II num. 4.5.2 p.136 y 4.6 p.140",
+      "cita": "'utilizando las siguientes herramientas: Finnish Risk Score (Anexo 18); Tablas de Estratificación de la OMS (Anexo 19)'",
+      "criterio": "Se aplica en cada consulta de valoración integral (instrumento obligatorio)",
+      "enConsulta": true
+    },
+    {
+      "id": "juv-rcv-lab",
+      "momento": "juventud",
+      "nombre": "Tamizaje de riesgo cardiovascular: glicemia basal, perfil lipídico, creatinina, uroanálisis",
+      "categoria": "riesgo_cardiometabolico",
+      "sexo": "ambos",
+      "edadMin": 18,
+      "edadMax": 28,
+      "frecuencia": {
+        "tipo": "segun_riesgo"
+      },
+      "responsable": "Laboratorio clínico (ordenado en consulta de medicina)",
+      "fuente": "Res. 3280/2018 MinSalud Cuadro 4 p.57; nota 77 p.138",
+      "cita": "'Solo en caso de identificar riesgo cardiovascular medio, alto, muy alto o riesgo moderado y alto de diabetes, a través de la aplicación del Finnish Risk Score y las tablas de Estratificación de la OMS'",
+      "criterio": "Riesgo CV medio/alto/muy alto (OMS) o riesgo de diabetes moderado/alto (FINDRISC)",
+      "cups": [
+        "907106",
+        "903841",
+        "903895",
+        "903868",
+        "903818",
+        "903815",
+        "903816"
+      ]
+    },
+    {
+      "id": "juv-sifilis",
+      "momento": "juventud",
+      "nombre": "Prueba rápida treponémica",
+      "categoria": "its",
+      "sexo": "ambos",
+      "edadMin": 18,
+      "edadMax": 28,
+      "frecuencia": {
+        "tipo": "segun_riesgo"
+      },
+      "responsable": "Medicina general, enfermería o auxiliar de enfermería",
+      "fuente": "Res. 3280/2018 MinSalud Cuadro 4 p.58",
+      "cita": "'Según exposición al riesgo (relaciones sexuales sin protección)'",
+      "criterio": "Relaciones sexuales sin protección",
+      "cups": [
+        "906039"
+      ]
+    },
+    {
+      "id": "juv-vih",
+      "momento": "juventud",
+      "nombre": "Prueba rápida para VIH con asesoría pre y pos test",
+      "categoria": "its",
+      "sexo": "ambos",
+      "edadMin": 18,
+      "edadMax": 28,
+      "frecuencia": {
+        "tipo": "segun_riesgo"
+      },
+      "responsable": "Medicina general, enfermería o auxiliar de enfermería (asesoría: medicina o enfermería)",
+      "fuente": "Res. 3280/2018 MinSalud Cuadro 4 p.58; num. 4.5.4 p.139",
+      "cita": "'previa asesoría pre y pos test y consentimiento informado en caso de relaciones sexuales sin protección'",
+      "criterio": "Relaciones sexuales sin protección",
+      "cups": [
+        "906249"
+      ]
+    },
+    {
+      "id": "juv-hepb",
+      "momento": "juventud",
+      "nombre": "Prueba rápida para Hepatitis B",
+      "categoria": "its",
+      "sexo": "ambos",
+      "edadMin": 18,
+      "edadMax": 28,
+      "frecuencia": {
+        "tipo": "segun_riesgo"
+      },
+      "responsable": "Medicina general, enfermería o auxiliar de enfermería",
+      "fuente": "Res. 3280/2018 MinSalud Cuadro 4 p.58; num. 4.5.4 p.139",
+      "cita": "'en caso de relaciones sexuales sin protección y que hayan nacido antes de 1996'",
+      "criterio": "Relaciones sexuales sin protección y nacido antes de 1996"
+    },
+    {
+      "id": "juv-hepc",
+      "momento": "juventud",
+      "nombre": "Prueba rápida para Hepatitis C",
+      "categoria": "its",
+      "sexo": "ambos",
+      "edadMin": 18,
+      "edadMax": 28,
+      "frecuencia": {
+        "tipo": "unica"
+      },
+      "responsable": "Medicina general, enfermería o auxiliar de enfermería",
+      "fuente": "Res. 3280/2018 MinSalud Cuadro 4 p.58",
+      "cita": "'Una vez en estas edades, cuando se identifique antecedentes de transfusiones de sangre antes de 1996'",
+      "criterio": "Antecedente de transfusión de sangre antes de 1996 en Colombia"
+    },
+    {
+      "id": "juv-visual",
+      "momento": "juventud",
+      "nombre": "Valoración de la salud visual (oftalmoscopia y agudeza visual con optotipos)",
+      "categoria": "salud_visual",
+      "sexo": "ambos",
+      "edadMin": 18,
+      "edadMax": 28,
+      "frecuencia": {
+        "tipo": "segun_riesgo"
+      },
+      "responsable": "Medicina general o especialista en medicina familiar",
+      "fuente": "Res. 3280/2018 MinSalud Anexo II num. 4.5.2 p.137",
+      "cita": "'Si la agudeza visual se encuentra reducida por debajo de 20/50, debe derivarse a una consulta resolutiva por optometría'",
+      "criterio": "Dentro de cada consulta de valoración integral",
+      "enConsulta": true
+    },
+    {
+      "id": "juv-auditiva",
+      "momento": "juventud",
+      "nombre": "Valoración de la salud auditiva y comunicativa (otoscopia, 2 preguntas, lista de chequeo Anexo 4)",
+      "categoria": "salud_auditiva",
+      "sexo": "ambos",
+      "edadMin": 18,
+      "edadMax": 28,
+      "frecuencia": {
+        "tipo": "segun_riesgo"
+      },
+      "responsable": "Medicina general o especialista en medicina familiar",
+      "fuente": "Res. 3280/2018 MinSalud Anexo II num. 4.5.2 p.138",
+      "cita": "'¿Tiene usted o ha tenido algún problema en el oído?, ¿Cree usted que escucha bien?'",
+      "criterio": "Dentro de cada consulta de valoración integral",
+      "enConsulta": true
+    },
+    {
+      "id": "juv-mental",
+      "momento": "juventud",
+      "nombre": "Tamización de depresión (preguntas de Whooley) y ansiedad (GAD-2)",
+      "categoria": "salud_mental",
+      "sexo": "ambos",
+      "edadMin": 18,
+      "edadMax": 28,
+      "frecuencia": {
+        "tipo": "segun_riesgo"
+      },
+      "responsable": "Medicina general o especialista en medicina familiar",
+      "fuente": "Res. 3280/2018 MinSalud Anexo II num. 4.5.2 p.138",
+      "cita": "'se debe aplicar las preguntas Whooley (Anexo 21) para tamización de depresión y cuestionario GAD-2 (Anexo 22)'",
+      "criterio": "Riesgos psicosociales: trastornos mentales familiares, SPA en familia, fracaso laboral/académico, problemas alimentarios, duelo, disfunción familiar",
+      "enConsulta": true
+    },
+    {
+      "id": "juv-sustancias",
+      "momento": "juventud",
+      "nombre": "ASSIST (sustancias psicoactivas) y AUDIT (alcohol)",
+      "categoria": "consumo_sustancias",
+      "sexo": "ambos",
+      "edadMin": 18,
+      "edadMax": 28,
+      "frecuencia": {
+        "tipo": "segun_riesgo"
+      },
+      "responsable": "Medicina general o especialista en medicina familiar",
+      "fuente": "Res. 3280/2018 MinSalud Anexo II num. 4.5.2 p.138",
+      "cita": "'Ante el consumo de SPA se debe aplicar el instrumento… (ASSIST) (Anexo 16) y en el de alcohol… (AUDIT) (Anexo 17)'",
+      "criterio": "Consumo de SPA o alcohol identificado",
+      "enConsulta": true
+    },
+    {
+      "id": "juv-zarit",
+      "momento": "juventud",
+      "nombre": "Escala Zarit de sobrecarga del cuidador",
+      "categoria": "salud_mental",
+      "sexo": "ambos",
+      "edadMin": 18,
+      "edadMax": 28,
+      "frecuencia": {
+        "tipo": "segun_riesgo"
+      },
+      "responsable": "Medicina general o especialista en medicina familiar",
+      "fuente": "Res. 3280/2018 MinSalud Anexo II num. 4.5.2 p.138",
+      "cita": "'En el caso de que la persona asuma el rol como cuidador se debe realizar la evaluación de sobrecarga del cuidador con la escala Zarit'",
+      "criterio": "Persona cuidadora",
+      "enConsulta": true
+    },
+    {
+      "id": "juv-tabaco",
+      "momento": "juventud",
+      "nombre": "Atenciones básicas para promover la cesación del consumo de tabaco",
+      "categoria": "consumo_sustancias",
+      "sexo": "ambos",
+      "edadMin": 18,
+      "edadMax": 28,
+      "frecuencia": {
+        "tipo": "segun_riesgo"
+      },
+      "responsable": "Medicina / equipo de salud",
+      "fuente": "Res. 3280/2018 MinSalud Anexo II num. 4.5.4 p.140",
+      "cita": "'Atenciones básicas para promover la cesación del consumo de tabaco a personas identificadas con tabaquismo'",
+      "criterio": "Tabaquismo"
+    },
+    {
+      "id": "juv-anticoncepcion",
+      "momento": "juventud",
+      "nombre": "Atención en salud para la asesoría en anticoncepción (primera vez y control)",
+      "categoria": "salud_sexual",
+      "sexo": "ambos",
+      "edadMin": 18,
+      "edadMax": 28,
+      "frecuencia": {
+        "tipo": "segun_riesgo"
+      },
+      "responsable": "Enfermería, medicina general o familiar",
+      "fuente": "Res. 3280/2018 MinSalud Cuadro 4 pp.59-60",
+      "cita": "'Por demanda'",
+      "criterio": "Por demanda",
+      "cups": [
+        "890201",
+        "890301",
+        "890205",
+        "890305"
+      ]
+    },
+    {
+      "id": "juv-vasectomia",
+      "momento": "juventud",
+      "nombre": "Vasectomía SOD",
+      "categoria": "salud_sexual",
+      "sexo": "M",
+      "edadMin": 18,
+      "edadMax": 28,
+      "frecuencia": {
+        "tipo": "segun_riesgo"
+      },
+      "responsable": "Especialista en urología",
+      "fuente": "Res. 3280/2018 MinSalud Cuadro 4 p.60",
+      "cita": "'Por demanda'",
+      "criterio": "Por demanda",
+      "cups": [
+        "637300"
+      ]
+    },
+    {
+      "id": "juv-preservativos",
+      "momento": "juventud",
+      "nombre": "Suministro de preservativos",
+      "categoria": "salud_sexual",
+      "sexo": "ambos",
+      "edadMin": 18,
+      "edadMax": 28,
+      "frecuencia": {
+        "tipo": "segun_riesgo"
+      },
+      "responsable": "No aplica",
+      "fuente": "Res. 3280/2018 MinSalud Cuadro 4 p.61",
+      "cita": "'Por demanda'",
+      "criterio": "Por demanda"
+    },
+    {
+      "id": "juv-vacunacion",
+      "momento": "juventud",
+      "nombre": "Vacunación según esquema vigente (PAI)",
+      "categoria": "vacunacion",
+      "sexo": "ambos",
+      "edadMin": 18,
+      "edadMax": 28,
+      "frecuencia": {
+        "tipo": "segun_riesgo"
+      },
+      "responsable": "Enfermería o auxiliar de enfermería",
+      "fuente": "Res. 3280/2018 MinSalud Cuadro 4 p.61",
+      "cita": "'Según esquema vigente… Manual técnico administrativo del PAI. Capítulo 16'",
+      "criterio": "Ver sección vacunacion",
+      "cups": [
+        "993"
+      ]
+    },
+    {
+      "id": "juv-edu-individual",
+      "momento": "juventud",
+      "nombre": "Educación individual para la salud",
+      "categoria": "educacion",
+      "sexo": "ambos",
+      "edadMin": 18,
+      "edadMax": 28,
+      "frecuencia": {
+        "tipo": "segun_riesgo"
+      },
+      "responsable": "Profesionales según necesidad",
+      "fuente": "Res. 3280/2018 MinSalud Cuadro 4 p.61",
+      "cita": "'Según valoración y criterio del profesional se establecerán los contenidos de educación'",
+      "cups": [
+        "9902"
+      ]
+    },
+    {
+      "id": "juv-edu-familia",
+      "momento": "juventud",
+      "nombre": "Educación dirigida a la familia",
+      "categoria": "educacion",
+      "sexo": "ambos",
+      "edadMin": 18,
+      "edadMax": 28,
+      "frecuencia": {
+        "tipo": "segun_riesgo"
+      },
+      "responsable": "Profesionales según necesidad",
+      "fuente": "Res. 3280/2018 MinSalud Cuadro 4 p.62",
+      "cita": "'Según valoración y criterio del profesional se establecerán los ciclos y contenidos'",
+      "cups": [
+        "9901"
+      ]
+    },
+    {
+      "id": "juv-edu-grupal",
+      "momento": "juventud",
+      "nombre": "Educación grupal para la salud",
+      "categoria": "educacion",
+      "sexo": "ambos",
+      "edadMin": 18,
+      "edadMax": 28,
+      "frecuencia": {
+        "tipo": "unica"
+      },
+      "responsable": "Profesionales según procedimiento de educación para la salud",
+      "fuente": "Res. 3280/2018 MinSalud Cuadro 4 p.62",
+      "cita": "'Se debe derivar a por lo menos a dos ciclos educativos'",
+      "criterio": "Al menos 2 ciclos educativos en el momento de vida",
+      "cups": [
+        "9901"
+      ]
+    },
+    {
+      "id": "adu-med-29-34",
+      "momento": "adultez",
+      "nombre": "Atención en salud por medicina general o medicina familiar (valoración integral)",
+      "categoria": "valoracion_integral",
+      "sexo": "ambos",
+      "edadMin": 29,
+      "edadMax": 34,
+      "frecuencia": {
+        "tipo": "unica"
+      },
+      "responsable": "Medicina general o especialista en medicina familiar",
+      "fuente": "Res. 3280/2018 MinSalud Anexo I Cuadro 5 p.63",
+      "cita": "X en rango 29–34 (Cuadro 5)",
+      "criterio": "Una consulta en el rango 29–34 años",
+      "cups": [
+        "890201"
+      ]
+    },
+    {
+      "id": "adu-med-35-39",
+      "momento": "adultez",
+      "nombre": "Atención en salud por medicina general o medicina familiar (valoración integral)",
+      "categoria": "valoracion_integral",
+      "sexo": "ambos",
+      "edadMin": 35,
+      "edadMax": 39,
+      "frecuencia": {
+        "tipo": "unica"
+      },
+      "responsable": "Medicina general o especialista en medicina familiar",
+      "fuente": "Res. 3280/2018 MinSalud Anexo I Cuadro 5 p.63",
+      "cita": "X en rango 35–39 (Cuadro 5)",
+      "criterio": "Una consulta en el rango 35–39 años",
+      "cups": [
+        "890201"
+      ]
+    },
+    {
+      "id": "adu-med-40-44",
+      "momento": "adultez",
+      "nombre": "Atención en salud por medicina general o medicina familiar (valoración integral)",
+      "categoria": "valoracion_integral",
+      "sexo": "ambos",
+      "edadMin": 40,
+      "edadMax": 44,
+      "frecuencia": {
+        "tipo": "unica"
+      },
+      "responsable": "Medicina general o especialista en medicina familiar",
+      "fuente": "Res. 3280/2018 MinSalud Anexo I Cuadro 5 p.63",
+      "cita": "X en rango 40–44 (Cuadro 5)",
+      "criterio": "Una consulta en el rango 40–44 años",
+      "cups": [
+        "890201"
+      ]
+    },
+    {
+      "id": "adu-med-45-49",
+      "momento": "adultez",
+      "nombre": "Atención en salud por medicina general o medicina familiar (valoración integral)",
+      "categoria": "valoracion_integral",
+      "sexo": "ambos",
+      "edadMin": 45,
+      "edadMax": 49,
+      "frecuencia": {
+        "tipo": "unica"
+      },
+      "responsable": "Medicina general o especialista en medicina familiar",
+      "fuente": "Res. 3280/2018 MinSalud Anexo I Cuadro 5 p.63",
+      "cita": "X en rango 45–49 (Cuadro 5)",
+      "criterio": "Una consulta en el rango 45–49 años",
+      "cups": [
+        "890201"
+      ]
+    },
+    {
+      "id": "adu-med-50-52",
+      "momento": "adultez",
+      "nombre": "Atención en salud por medicina general o medicina familiar (valoración integral)",
+      "categoria": "valoracion_integral",
+      "sexo": "ambos",
+      "edadMin": 50,
+      "edadMax": 52,
+      "frecuencia": {
+        "tipo": "unica"
+      },
+      "responsable": "Medicina general o especialista en medicina familiar",
+      "fuente": "Res. 3280/2018 MinSalud Anexo I Cuadro 5 p.63",
+      "cita": "X en rango 50–52 (Cuadro 5)",
+      "criterio": "Una consulta en el rango 50–52 años",
+      "cups": [
+        "890201"
+      ]
+    },
+    {
+      "id": "adu-med-53-55",
+      "momento": "adultez",
+      "nombre": "Atención en salud por medicina general o medicina familiar (valoración integral)",
+      "categoria": "valoracion_integral",
+      "sexo": "ambos",
+      "edadMin": 53,
+      "edadMax": 55,
+      "frecuencia": {
+        "tipo": "unica"
+      },
+      "responsable": "Medicina general o especialista en medicina familiar",
+      "fuente": "Res. 3280/2018 MinSalud Anexo I Cuadro 5 p.63",
+      "cita": "X en rango 53–55 (Cuadro 5)",
+      "criterio": "Una consulta en el rango 53–55 años",
+      "cups": [
+        "890201"
+      ]
+    },
+    {
+      "id": "adu-med-56-59",
+      "momento": "adultez",
+      "nombre": "Atención en salud por medicina general o medicina familiar (valoración integral)",
+      "categoria": "valoracion_integral",
+      "sexo": "ambos",
+      "edadMin": 56,
+      "edadMax": 59,
+      "frecuencia": {
+        "tipo": "unica"
+      },
+      "responsable": "Medicina general o especialista en medicina familiar",
+      "fuente": "Res. 3280/2018 MinSalud Anexo I Cuadro 5 p.63",
+      "cita": "X en rango 56–59 (Cuadro 5)",
+      "criterio": "Una consulta en el rango 56–59 años",
+      "cups": [
+        "890201"
+      ]
+    },
+    {
+      "id": "adu-odonto",
+      "momento": "adultez",
+      "nombre": "Atención en salud bucal por profesional de odontología",
+      "categoria": "salud_bucal",
+      "sexo": "ambos",
+      "edadMin": 29,
+      "edadMax": 59,
+      "frecuencia": {
+        "tipo": "cada_n_anios",
+        "n": 2
+      },
+      "responsable": "Profesional en odontología",
+      "fuente": "Res. 3280/2018 MinSalud Cuadro 5 p.63",
+      "cita": "'Una vez cada dos años'",
+      "cups": [
+        "890203"
+      ]
+    },
+    {
+      "id": "adu-profilaxis",
+      "momento": "adultez",
+      "nombre": "Profilaxis y remoción de placa bacteriana",
+      "categoria": "salud_bucal",
+      "sexo": "ambos",
+      "edadMin": 29,
+      "edadMax": 59,
+      "frecuencia": {
+        "tipo": "cada_n_anios",
+        "n": 2
+      },
+      "responsable": "Odontología o técnico auxiliar en salud oral",
+      "fuente": "Res. 3280/2018 MinSalud Cuadro 5 p.68; Anexo II 7.6.1 p.162",
+      "cita": "'1 vez cada dos años' / 'Adultez: Cada dos años'",
+      "cups": [
+        "997310"
+      ]
+    },
+    {
+      "id": "adu-detartraje",
+      "momento": "adultez",
+      "nombre": "Detartraje supragingival",
+      "categoria": "salud_bucal",
+      "sexo": "ambos",
+      "edadMin": 29,
+      "edadMax": 59,
+      "frecuencia": {
+        "tipo": "segun_riesgo"
+      },
+      "responsable": "Odontología o técnico auxiliar en salud oral (supervisado)",
+      "fuente": "Res. 3280/2018 MinSalud Cuadro 5 p.68; Res. 276/2019 MinSalud 7.6.4",
+      "cita": "'Según necesidad'",
+      "criterio": "Presencia de depósitos calcificados o manchas extrínsecas",
+      "cups": [
+        "997301"
+      ]
+    },
+    {
+      "id": "adu-rcv-escalas",
+      "momento": "adultez",
+      "nombre": "Clasificación del riesgo cardiovascular y metabólico (Finnish Risk Score, tablas OMS, Framingham) con IMC y perímetro de cintura",
+      "categoria": "riesgo_cardiometabolico",
+      "sexo": "ambos",
+      "edadMin": 29,
+      "edadMax": 59,
+      "frecuencia": {
+        "tipo": "segun_riesgo"
+      },
+      "responsable": "Medicina general o especialista en medicina familiar",
+      "fuente": "Res. 3280/2018 MinSalud Anexo II num. 5.5.2 p.144",
+      "cita": "'En caso de identificar riesgo cardiovascular medio, alto, o riesgo moderado y alto de diabetes se debe derivar a la Ruta Integral… cardio cerebro vascular metabólica'",
+      "criterio": "En cada consulta de valoración integral (instrumento obligatorio)",
+      "enConsulta": true
+    },
+    {
+      "id": "adu-rcv-lab",
+      "momento": "adultez",
+      "nombre": "Tamizaje de riesgo cardiovascular y metabólico: glicemia basal, perfil lipídico, creatinina, uroanálisis",
+      "categoria": "riesgo_cardiometabolico",
+      "sexo": "ambos",
+      "edadMin": 29,
+      "edadMax": 59,
+      "frecuencia": {
+        "tipo": "cada_n_anios",
+        "n": 5
+      },
+      "responsable": "Laboratorio clínico (ordenado en consulta de medicina)",
+      "fuente": "Res. 3280/2018 MinSalud Cuadro 5 p.66; Anexo II 5.5.4 b p.146",
+      "cita": "'Quinquenal' / 'Tamización para riesgo cardiovascular y metabólico cada cinco años'",
+      "criterio": "Toda la población adulta (no condicionado a riesgo)",
+      "cups": [
+        "907106",
+        "903841",
+        "903895",
+        "903868",
+        "903818",
+        "903815",
+        "903816"
+      ]
+    },
+    {
+      "id": "adu-psa",
+      "momento": "adultez",
+      "nombre": "Tamizaje para cáncer de próstata (PSA)",
+      "categoria": "cancer",
+      "sexo": "M",
+      "edadMin": 50,
+      "edadMax": 59,
+      "frecuencia": {
+        "tipo": "cada_n_anios",
+        "n": 5
+      },
+      "responsable": "Laboratorio; decisión concertada con medicina",
+      "fuente": "Res. 3280/2018 MinSalud Cuadro 5 p.65; Res. 276/2019 MinSalud num. 11.6",
+      "cita": "'Cada 5 años a partir de los 50 años' (cuadro); 'tamización de oportunidad… en una frecuencia no inferior a cinco años y previa explicación… de los potenciales riesgos y beneficios' (Res. 276)",
+      "criterio": "Hombres 50–75 años, tamización de oportunidad con decisión informada",
+      "cups": [
+        "906611"
+      ]
+    },
+    {
+      "id": "adu-tacto-rectal",
+      "momento": "adultez",
+      "nombre": "Tamizaje para cáncer de próstata (tacto rectal)",
+      "categoria": "cancer",
+      "sexo": "M",
+      "edadMin": 50,
+      "edadMax": 59,
+      "frecuencia": {
+        "tipo": "cada_n_anios",
+        "n": 5
+      },
+      "responsable": "Profesional en medicina entrenado o especialista en urología",
+      "fuente": "Res. 3280/2018 MinSalud Cuadro 5 p.65; Res. 276/2019 MinSalud num. 11.6",
+      "cita": "'Cada 5 años a partir de los 50 años'; 'Si el tacto rectal se realiza en la consulta de medicina, el PSA se debe realizar 10 días después'",
+      "criterio": "Hombres 50–75 años"
+    },
+    {
+      "id": "adu-prostata-riesgo",
+      "momento": "adultez",
+      "nombre": "Clasificación de riesgo de cáncer de próstata y tacto rectal concertado (hombres ≥40 con riesgo)",
+      "categoria": "cancer",
+      "sexo": "M",
+      "edadMin": 40,
+      "edadMax": 59,
+      "frecuencia": {
+        "tipo": "segun_riesgo"
+      },
+      "responsable": "Profesional en medicina",
+      "fuente": "Res. 276/2019 MinSalud num. 11.6",
+      "cita": "'En hombres de 40 o más años de edad con antecedentes familiares, identificación de factores de riesgo individual o hallazgos clínicos, se debe establecer la clasificación del riesgo… y concertar la realización de tacto rectal'",
+      "criterio": "Antecedente familiar, factores de riesgo individual (p. ej. raza negra según texto original 3280) o hallazgos clínicos"
+    },
+    {
+      "id": "adu-colon-fit",
+      "momento": "adultez",
+      "nombre": "Tamizaje para cáncer de colon (sangre oculta en materia fecal por inmunoquímica)",
+      "categoria": "cancer",
+      "sexo": "ambos",
+      "edadMin": 50,
+      "edadMax": 59,
+      "frecuencia": {
+        "tipo": "cada_n_anios",
+        "n": 2
+      },
+      "responsable": "Laboratorio",
+      "fuente": "Res. 3280/2018 MinSalud Cuadro 5 p.66; Anexo II 12.4 p.178",
+      "cita": "'Cada 2 años a partir de los 50 años'",
+      "criterio": "Población 50–75 años sin factores de riesgo alto (los de riesgo alto van a la ruta de cáncer)",
+      "cups": [
+        "907009"
+      ]
+    },
+    {
+      "id": "adu-colonoscopia",
+      "momento": "adultez",
+      "nombre": "Colonoscopia",
+      "categoria": "cancer",
+      "sexo": "ambos",
+      "edadMin": 50,
+      "edadMax": 59,
+      "frecuencia": {
+        "tipo": "segun_riesgo"
+      },
+      "responsable": "Especialista en gastroenterología y endoscopia",
+      "fuente": "Res. 3280/2018 MinSalud Cuadro 5 p.66 y nota p.69",
+      "cita": "'Según resultados prueba de sangre oculta'; nota: 'esta tecnología se considera como prueba de tamizaje a realizar cada 10 años, según disponibilidad'",
+      "criterio": "Sangre oculta positiva (o tamizaje cada 10 años si disponible)",
+      "cups": [
+        "452301"
+      ]
+    },
+    {
+      "id": "adu-sifilis",
+      "momento": "adultez",
+      "nombre": "Prueba rápida treponémica",
+      "categoria": "its",
+      "sexo": "ambos",
+      "edadMin": 29,
+      "edadMax": 59,
+      "frecuencia": {
+        "tipo": "segun_riesgo"
+      },
+      "responsable": "Medicina general, enfermería o auxiliar de enfermería",
+      "fuente": "Res. 3280/2018 MinSalud Cuadro 5 p.66",
+      "cita": "'Según exposición al riesgo (relaciones sexuales sin protección)'",
+      "criterio": "Relaciones sexuales sin protección",
+      "cups": [
+        "906039"
+      ]
+    },
+    {
+      "id": "adu-vih",
+      "momento": "adultez",
+      "nombre": "Prueba rápida para VIH con asesoría pre y pos test",
+      "categoria": "its",
+      "sexo": "ambos",
+      "edadMin": 29,
+      "edadMax": 59,
+      "frecuencia": {
+        "tipo": "segun_riesgo"
+      },
+      "responsable": "Medicina general, enfermería o auxiliar de enfermería",
+      "fuente": "Res. 3280/2018 MinSalud Cuadro 5 pp.66-67",
+      "cita": "'Según exposición al riesgo (relaciones sexuales sin protección)'",
+      "criterio": "Relaciones sexuales sin protección",
+      "cups": [
+        "906249"
+      ]
+    },
+    {
+      "id": "adu-hepb",
+      "momento": "adultez",
+      "nombre": "Prueba rápida para Hepatitis B",
+      "categoria": "its",
+      "sexo": "ambos",
+      "edadMin": 29,
+      "edadMax": 59,
+      "frecuencia": {
+        "tipo": "segun_riesgo"
+      },
+      "responsable": "Medicina general, enfermería o auxiliar de enfermería",
+      "fuente": "Res. 3280/2018 MinSalud Cuadro 5 p.67; 5.5.4 f p.146",
+      "cita": "'en caso de relaciones sexuales sin protección y que hayan nacido antes de 1996'",
+      "criterio": "Relaciones sexuales sin protección y nacido antes de 1996"
+    },
+    {
+      "id": "adu-hepc-riesgo",
+      "momento": "adultez",
+      "nombre": "Prueba rápida para Hepatitis C (por antecedente transfusional)",
+      "categoria": "its",
+      "sexo": "ambos",
+      "edadMin": 29,
+      "edadMax": 49,
+      "frecuencia": {
+        "tipo": "unica"
+      },
+      "responsable": "Medicina general, enfermería o auxiliar de enfermería",
+      "fuente": "Res. 3280/2018 MinSalud Cuadro 5 p.67",
+      "cita": "'Una vez en estas edades, cuando se identifique antecedentes de transfusiones de sangre antes de 1996'",
+      "criterio": "Transfusión de sangre antes de 1996 en Colombia"
+    },
+    {
+      "id": "adu-hepc-50",
+      "momento": "adultez",
+      "nombre": "Prueba rápida para Hepatitis C (poblacional)",
+      "categoria": "its",
+      "sexo": "ambos",
+      "edadMin": 50,
+      "edadMax": 59,
+      "frecuencia": {
+        "tipo": "unica"
+      },
+      "responsable": "Medicina general, enfermería o auxiliar de enfermería",
+      "fuente": "Res. 3280/2018 MinSalud Cuadro 5 p.67; 5.5.4 f p.146",
+      "cita": "'Para toda la población a partir de los 50 años de edad una vez en la vida'",
+      "criterio": "Una vez en la vida desde los 50 años"
+    },
+    {
+      "id": "adu-visual",
+      "momento": "adultez",
+      "nombre": "Valoración de la salud visual (oftalmoscopia y agudeza visual)",
+      "categoria": "salud_visual",
+      "sexo": "ambos",
+      "edadMin": 29,
+      "edadMax": 59,
+      "frecuencia": {
+        "tipo": "segun_riesgo"
+      },
+      "responsable": "Medicina general o especialista en medicina familiar",
+      "fuente": "Res. 3280/2018 MinSalud Anexo II 5.5.2 pp.144-145",
+      "cita": "'Si la agudeza visual se encuentra reducida por debajo de 20/50, debe derivarse a una consulta resolutiva por optometría'",
+      "criterio": "Dentro de cada consulta de valoración integral",
+      "enConsulta": true
+    },
+    {
+      "id": "adu-auditiva",
+      "momento": "adultez",
+      "nombre": "Valoración de la salud auditiva y comunicativa (otoscopia, 2 preguntas, lista de chequeo Anexo 4)",
+      "categoria": "salud_auditiva",
+      "sexo": "ambos",
+      "edadMin": 29,
+      "edadMax": 59,
+      "frecuencia": {
+        "tipo": "segun_riesgo"
+      },
+      "responsable": "Medicina general o especialista en medicina familiar",
+      "fuente": "Res. 3280/2018 MinSalud Anexo II 5.5.2 p.145",
+      "cita": "'adicionalmente, aplicar la lista de chequeo de factores de riesgo de las enfermedades del oído… (Anexo 4)'",
+      "criterio": "Dentro de cada consulta de valoración integral",
+      "enConsulta": true
+    },
+    {
+      "id": "adu-mental",
+      "momento": "adultez",
+      "nombre": "Tamización de depresión (Whooley) y ansiedad (GAD-2)",
+      "categoria": "salud_mental",
+      "sexo": "ambos",
+      "edadMin": 29,
+      "edadMax": 59,
+      "frecuencia": {
+        "tipo": "segun_riesgo"
+      },
+      "responsable": "Medicina general o especialista en medicina familiar",
+      "fuente": "Res. 3280/2018 MinSalud Anexo II 5.5.1 h p.143",
+      "cita": "'se debe aplicar las preguntas Whooley (Anexo 21) para tamización de depresión y Cuestionario GAD-2 (Anexo 22)'",
+      "criterio": "Riesgos psicosociales identificados",
+      "enConsulta": true
+    },
+    {
+      "id": "adu-sustancias",
+      "momento": "adultez",
+      "nombre": "ASSIST (sustancias psicoactivas) y AUDIT (alcohol)",
+      "categoria": "consumo_sustancias",
+      "sexo": "ambos",
+      "edadMin": 29,
+      "edadMax": 59,
+      "frecuencia": {
+        "tipo": "segun_riesgo"
+      },
+      "responsable": "Medicina general o especialista en medicina familiar",
+      "fuente": "Res. 3280/2018 MinSalud Anexo II 5.5.1 h p.143",
+      "cita": "'Ante el consumo de SPA se debe aplicar el instrumento… (ASSIST)… y en el de alcohol… (AUDIT)'",
+      "criterio": "Consumo identificado",
+      "enConsulta": true
+    },
+    {
+      "id": "adu-epoc",
+      "momento": "adultez",
+      "nombre": "Cuestionario de EPOC (Anexo 24) y cálculo de paquetes/año",
+      "categoria": "consumo_sustancias",
+      "sexo": "ambos",
+      "edadMin": 29,
+      "edadMax": 59,
+      "frecuencia": {
+        "tipo": "segun_riesgo"
+      },
+      "responsable": "Medicina general o especialista en medicina familiar",
+      "fuente": "Res. 3280/2018 MinSalud Anexo II 5.5.1 c p.142",
+      "cita": "'En caso de identificar factores de riesgo para EPOC se debe aplicar cuestionario para el mismo (Anexo 24)'",
+      "criterio": "Fumador/exfumador o exposición a humo de leña o carbón",
+      "enConsulta": true
+    },
+    {
+      "id": "adu-zarit",
+      "momento": "adultez",
+      "nombre": "Escala Zarit de sobrecarga del cuidador",
+      "categoria": "salud_mental",
+      "sexo": "ambos",
+      "edadMin": 29,
+      "edadMax": 59,
+      "frecuencia": {
+        "tipo": "segun_riesgo"
+      },
+      "responsable": "Medicina general o especialista en medicina familiar",
+      "fuente": "Res. 3280/2018 MinSalud Anexo II 5.5.1 h p.143",
+      "cita": "'se debe realizar la evaluación de sobrecarga del cuidador con la escala Zarit'",
+      "criterio": "Persona cuidadora",
+      "enConsulta": true
+    },
+    {
+      "id": "adu-tabaco",
+      "momento": "adultez",
+      "nombre": "Atenciones básicas para promover la cesación del consumo de tabaco",
+      "categoria": "consumo_sustancias",
+      "sexo": "ambos",
+      "edadMin": 29,
+      "edadMax": 59,
+      "frecuencia": {
+        "tipo": "segun_riesgo"
+      },
+      "responsable": "Medicina / equipo de salud",
+      "fuente": "Res. 3280/2018 MinSalud Anexo II 5.5.4 f p.147",
+      "cita": "'Atenciones básicas para promover la cesación del consumo de tabaco a personas identificadas con tabaquismo'",
+      "criterio": "Tabaquismo"
+    },
+    {
+      "id": "adu-anticoncepcion",
+      "momento": "adultez",
+      "nombre": "Atención en salud para la asesoría en anticoncepción (primera vez y control)",
+      "categoria": "salud_sexual",
+      "sexo": "ambos",
+      "edadMin": 29,
+      "edadMax": 59,
+      "frecuencia": {
+        "tipo": "segun_riesgo"
+      },
+      "responsable": "Enfermería, medicina general o familiar",
+      "fuente": "Res. 3280/2018 MinSalud Cuadro 5 p.67 y nota ** p.69",
+      "cita": "'Por demanda' / desde 50 años 'Por demanda**': 'Este procedimiento está disponible para la población masculina'",
+      "criterio": "Por demanda",
+      "cups": [
+        "890201",
+        "890301",
+        "890205",
+        "890305"
+      ]
+    },
+    {
+      "id": "adu-vasectomia",
+      "momento": "adultez",
+      "nombre": "Vasectomía SOD",
+      "categoria": "salud_sexual",
+      "sexo": "M",
+      "edadMin": 29,
+      "edadMax": 59,
+      "frecuencia": {
+        "tipo": "segun_riesgo"
+      },
+      "responsable": "Especialista en urología",
+      "fuente": "Res. 3280/2018 MinSalud Cuadro 5 p.67",
+      "cita": "'Por demanda'",
+      "criterio": "Por demanda",
+      "cups": [
+        "637300"
+      ]
+    },
+    {
+      "id": "adu-preservativos",
+      "momento": "adultez",
+      "nombre": "Suministro de preservativos",
+      "categoria": "salud_sexual",
+      "sexo": "ambos",
+      "edadMin": 29,
+      "edadMax": 59,
+      "frecuencia": {
+        "tipo": "segun_riesgo"
+      },
+      "responsable": "No aplica",
+      "fuente": "Res. 3280/2018 MinSalud Cuadro 5 p.68",
+      "cita": "'Por demanda según parámetros establecidos en el documento de directrices'",
+      "criterio": "Por demanda"
+    },
+    {
+      "id": "adu-vacunacion",
+      "momento": "adultez",
+      "nombre": "Vacunación según esquema vigente (PAI)",
+      "categoria": "vacunacion",
+      "sexo": "ambos",
+      "edadMin": 29,
+      "edadMax": 59,
+      "frecuencia": {
+        "tipo": "segun_riesgo"
+      },
+      "responsable": "Enfermería o auxiliar de enfermería",
+      "fuente": "Res. 3280/2018 MinSalud Cuadro 5 p.69",
+      "cita": "'Según esquema vigente'",
+      "criterio": "Ver sección vacunacion",
+      "cups": [
+        "993"
+      ]
+    },
+    {
+      "id": "adu-edu-individual",
+      "momento": "adultez",
+      "nombre": "Educación individual para la salud",
+      "categoria": "educacion",
+      "sexo": "ambos",
+      "edadMin": 29,
+      "edadMax": 59,
+      "frecuencia": {
+        "tipo": "segun_riesgo"
+      },
+      "responsable": "Profesionales según necesidad",
+      "fuente": "Res. 3280/2018 MinSalud Cuadro 5 p.69",
+      "cita": "'Según valoración y criterio del profesional'",
+      "cups": [
+        "9902"
+      ]
+    },
+    {
+      "id": "adu-edu-familia",
+      "momento": "adultez",
+      "nombre": "Educación dirigida a la familia",
+      "categoria": "educacion",
+      "sexo": "ambos",
+      "edadMin": 29,
+      "edadMax": 59,
+      "frecuencia": {
+        "tipo": "segun_riesgo"
+      },
+      "responsable": "Profesionales según necesidad",
+      "fuente": "Res. 3280/2018 MinSalud Cuadro 5 p.69",
+      "cita": "'Según valoración y criterio del profesional se establecerán los ciclos y contenidos'",
+      "cups": [
+        "9901"
+      ]
+    },
+    {
+      "id": "adu-edu-grupal",
+      "momento": "adultez",
+      "nombre": "Educación grupal para la salud",
+      "categoria": "educacion",
+      "sexo": "ambos",
+      "edadMin": 29,
+      "edadMax": 59,
+      "frecuencia": {
+        "tipo": "unica"
+      },
+      "responsable": "Profesionales según procedimiento de educación para la salud",
+      "fuente": "Res. 3280/2018 MinSalud Cuadro 5 p.69",
+      "cita": "'Se debe derivar a por lo menos a dos ciclos educativos'",
+      "criterio": "Al menos 2 ciclos educativos en el momento de vida",
+      "cups": [
+        "9901"
+      ]
+    },
+    {
+      "id": "vac-fiebre-amarilla",
+      "momento": "juventud_adultez",
+      "nombre": "Vacuna contra fiebre amarilla (dosis única)",
+      "categoria": "vacunacion",
+      "sexo": "ambos",
+      "edadMin": 18,
+      "edadMax": 59,
+      "frecuencia": {
+        "tipo": "unica"
+      },
+      "responsable": "Enfermería o auxiliar de enfermería",
+      "fuente": "Lineamientos gestión y administración PAI 2026 (MinSalud) Tabla 1",
+      "cita": "'vacunación de población de 9 meses a 59 años en municipios de bajo riesgo' (además ampliación en municipios de alto/muy alto riesgo, Emergencia Sanitaria 2025)",
+      "criterio": "Sin dosis previa; residentes en municipios de riesgo o viajeros a zonas de riesgo"
+    },
+    {
+      "id": "vac-influenza-riesgo",
+      "momento": "juventud_adultez",
+      "nombre": "Vacuna contra influenza estacional",
+      "categoria": "vacunacion",
+      "sexo": "ambos",
+      "edadMin": 18,
+      "edadMax": 59,
+      "frecuencia": {
+        "tipo": "anual"
+      },
+      "responsable": "Enfermería o auxiliar de enfermería",
+      "fuente": "Lineamientos técnicos vacunación influenza estacional cepa sur 2025 (MinSalud) num. 2.5",
+      "cita": "'Obesidad mórbida: Se vacunará a todo usuario cuyo índice de Masa Corporal (IMC) sea igual o mayor a 40'; también EPOC/asma, DM con comorbilidad, HTA con complicaciones (falla cardiaca, valvulopatías), cardiopatías, inmunocomprometidos, diálisis, hepatopatía crónica",
+      "criterio": "Solo con comorbilidad de riesgo definida en el lineamiento (universal desde 60 años)"
+    },
+    {
+      "id": "vac-hepb-priorizados",
+      "momento": "juventud_adultez",
+      "nombre": "Vacuna contra hepatitis B (poblaciones priorizadas)",
+      "categoria": "vacunacion",
+      "sexo": "ambos",
+      "edadMin": 18,
+      "edadMax": 59,
+      "frecuencia": {
+        "tipo": "segun_riesgo"
+      },
+      "responsable": "Enfermería o auxiliar de enfermería",
+      "fuente": "Lineamientos gestión y administración PAI 2026 (MinSalud)",
+      "cita": "'Tamizaje y la vacunación contra el virus de la hepatitis b a poblaciones vulnerables priorizadas'",
+      "criterio": "Solo poblaciones vulnerables priorizadas por el territorio; no universal en adultos"
+    },
+    {
+      "id": "vac-td-hombre",
+      "momento": "juventud_adultez",
+      "nombre": "Toxoide tetánico y diftérico del adulto (Td)",
+      "categoria": "vacunacion",
+      "sexo": "ambos",
+      "edadMin": 18,
+      "edadMax": 59,
+      "frecuencia": {
+        "tipo": "segun_riesgo"
+      },
+      "responsable": "Enfermería o auxiliar de enfermería",
+      "fuente": "Ficha técnica PAI SDS Bogotá (nov 2024) – fuente territorial; Res. 3280/2018 MinSalud pp.139,146",
+      "cita": "Esquema de 5 dosis dirigido a 'Mujeres en edad fértil de 10 a 49 años'; en hombres no se encontró esquema rutinario",
+      "criterio": "NO CONFIRMADO para hombres: solo según antecedente vacunal / criterio clínico",
+      "confianza": "baja"
+    },
+    {
+      "id": "vac-vph",
+      "momento": "juventud_adultez",
+      "nombre": "Vacuna contra VPH",
+      "categoria": "vacunacion",
+      "sexo": "ambos",
+      "edadMin": 9,
+      "edadMax": 17,
+      "frecuencia": {
+        "tipo": "unica"
+      },
+      "responsable": "Enfermería",
+      "fuente": "Lineamientos gestión y administración PAI 2026 (MinSalud) Tabla 1",
+      "cita": "'se amplía a niños de 9 a 17 años, bajo esquema de dosis única'",
+      "criterio": "NO APLICA a 18–59 años",
+      "aplicaEn18a59": false
+    },
+    {
+      "id": "vac-covid",
+      "momento": "juventud_adultez",
+      "nombre": "Vacuna contra COVID-19",
+      "categoria": "vacunacion",
+      "sexo": "ambos",
+      "edadMin": 18,
+      "edadMax": 59,
+      "frecuencia": {
+        "tipo": "segun_riesgo"
+      },
+      "responsable": "Enfermería",
+      "fuente": "Ficha técnica PAI SDS Bogotá (nov 2024) – fuente territorial; Lineamientos gestión y administración PAI 2026 (MinSalud)",
+      "cita": "'Población para vacunar con COVID-19… (de acuerdo a lineamiento vigente del MSPS)'",
+      "criterio": "Según lineamiento vigente del MSPS (grupos 2026 no confirmados)",
+      "confianza": "baja"
+    }
+  ],
+  "controlesCronicos": [
+    {
+      "id": "hta-control-medico",
+      "momento": "juventud_adultez",
+      "nombre": "Consulta de control o seguimiento por medicina general/familiar/interna",
+      "categoria": "control",
+      "sexo": "ambos",
+      "edadMin": 18,
+      "edadMax": 59,
+      "frecuencia": {
+        "tipo": "cada_n_meses",
+        "n": 6
+      },
+      "responsable": "Medicina general, familiar o interna",
+      "fuente": "Proyecto de resolución RIAS CCVM 2022 (MinSalud, borrador; anexo técnico) Tabla 5",
+      "cita": "Frecuencia mínima anual: 2",
+      "criterio": "Mínimo 2 al año (borrador, no adoptado)",
+      "cups": [
+        "890301",
+        "890101",
+        "890363",
+        "890366"
+      ],
+      "estatusFuente": "proyecto",
+      "condicion": "hta"
+    },
+    {
+      "id": "hta-control-enfermeria",
+      "momento": "juventud_adultez",
+      "nombre": "Consulta de control o seguimiento por enfermería",
+      "categoria": "control",
+      "sexo": "ambos",
+      "edadMin": 18,
+      "edadMax": 59,
+      "frecuencia": {
+        "tipo": "cada_n_meses",
+        "n": 4
+      },
+      "responsable": "Enfermería",
+      "fuente": "Proyecto de resolución RIAS CCVM 2022 (MinSalud, borrador; anexo técnico) Tabla 5",
+      "cita": "Frecuencia mínima anual: 3",
+      "criterio": "Mínimo 3 al año (borrador)",
+      "cups": [
+        "890305"
+      ],
+      "estatusFuente": "proyecto",
+      "condicion": "hta"
+    },
+    {
+      "id": "hta-nutricion",
+      "momento": "juventud_adultez",
+      "nombre": "Consulta de control por nutrición y dietética",
+      "categoria": "control",
+      "sexo": "ambos",
+      "edadMin": 18,
+      "edadMax": 59,
+      "frecuencia": {
+        "tipo": "segun_riesgo"
+      },
+      "responsable": "Nutrición",
+      "fuente": "Proyecto de resolución RIAS CCVM 2022 (MinSalud, borrador; anexo técnico) Tabla 5; GPC HTA primaria No.18 – Actualización parcial 2025 (MinSalud/IETS) Rec. 20 y 25",
+      "cita": "'Según resultado de la valoración inicial'; GPC: atención interdisciplinaria incluye nutrición y dietética",
+      "criterio": "Según valoración inicial",
+      "cups": [
+        "890306"
+      ],
+      "estatusFuente": "proyecto+GPC",
+      "condicion": "hta"
+    },
+    {
+      "id": "hta-creatinina-tfge",
+      "momento": "juventud_adultez",
+      "nombre": "Creatinina sérica con cálculo de TFGe (CKD-EPI 2021)",
+      "categoria": "laboratorio",
+      "sexo": "ambos",
+      "edadMin": 18,
+      "edadMax": 59,
+      "frecuencia": {
+        "tipo": "anual"
+      },
+      "responsable": "Laboratorio",
+      "fuente": "Proyecto de resolución RIAS CCVM 2022 (MinSalud, borrador; anexo técnico) Tabla 5; GPC HTA primaria No.18 – Actualización parcial 2025 (MinSalud/IETS) Rec. 26-27",
+      "cita": "Tabla 5: '1' al año; GPC Rec. 26: 'medir la creatinina sérica y calcular la tasa de filtración glomerular estimada (TFGe)… desde el momento del diagnóstico'",
+      "cups": [
+        "903825"
+      ],
+      "estatusFuente": "proyecto+GPC",
+      "condicion": "hta"
+    },
+    {
+      "id": "hta-potasio-sodio",
+      "momento": "juventud_adultez",
+      "nombre": "Potasio y sodio séricos",
+      "categoria": "laboratorio",
+      "sexo": "ambos",
+      "edadMin": 18,
+      "edadMax": 59,
+      "frecuencia": {
+        "tipo": "anual"
+      },
+      "responsable": "Laboratorio",
+      "fuente": "Proyecto de resolución RIAS CCVM 2022 (MinSalud, borrador; anexo técnico) Tabla 5",
+      "cita": "Tabla 5: SODIO 1, POTASIO 1",
+      "cups": [
+        "903859",
+        "903864"
+      ],
+      "estatusFuente": "proyecto",
+      "condicion": "hta"
+    },
+    {
+      "id": "hta-glucemia",
+      "momento": "juventud_adultez",
+      "nombre": "Glucemia en ayunas",
+      "categoria": "laboratorio",
+      "sexo": "ambos",
+      "edadMin": 18,
+      "edadMax": 59,
+      "frecuencia": {
+        "tipo": "anual"
+      },
+      "responsable": "Laboratorio",
+      "fuente": "Proyecto de resolución RIAS CCVM 2022 (MinSalud, borrador; anexo técnico) Tabla 5",
+      "cita": "Tabla 5: GLUCEMIA AYUNAS 1",
+      "cups": [
+        "903841"
+      ],
+      "estatusFuente": "proyecto",
+      "condicion": "hta"
+    },
+    {
+      "id": "hta-acido-urico",
+      "momento": "juventud_adultez",
+      "nombre": "Ácido úrico",
+      "categoria": "laboratorio",
+      "sexo": "ambos",
+      "edadMin": 18,
+      "edadMax": 59,
+      "frecuencia": {
+        "tipo": "anual"
+      },
+      "responsable": "Laboratorio",
+      "fuente": "Proyecto de resolución RIAS CCVM 2022 (MinSalud, borrador; anexo técnico) Tabla 5",
+      "cita": "Tabla 5: ACIDO URICO 1",
+      "cups": [
+        "903801"
+      ],
+      "estatusFuente": "proyecto",
+      "condicion": "hta"
+    },
+    {
+      "id": "hta-perfil-lipidico",
+      "momento": "juventud_adultez",
+      "nombre": "Perfil lipídico (HDL, LDL, colesterol total, triglicéridos)",
+      "categoria": "laboratorio",
+      "sexo": "ambos",
+      "edadMin": 18,
+      "edadMax": 59,
+      "frecuencia": {
+        "tipo": "anual"
+      },
+      "responsable": "Laboratorio",
+      "fuente": "Proyecto de resolución RIAS CCVM 2022 (MinSalud, borrador; anexo técnico) Tabla 5",
+      "cita": "'1 vez, si hay dislipidemia realizar control cada 3 meses hasta alcanzar metas según riesgo'",
+      "criterio": "Anual; cada 3 meses si dislipidemia hasta metas",
+      "cups": [
+        "903815",
+        "903816",
+        "903817",
+        "903818",
+        "903868"
+      ],
+      "estatusFuente": "proyecto",
+      "condicion": "hta"
+    },
+    {
+      "id": "hta-uroanalisis",
+      "momento": "juventud_adultez",
+      "nombre": "Uroanálisis con sedimento y densidad urinaria",
+      "categoria": "laboratorio",
+      "sexo": "ambos",
+      "edadMin": 18,
+      "edadMax": 59,
+      "frecuencia": {
+        "tipo": "anual"
+      },
+      "responsable": "Laboratorio",
+      "fuente": "Proyecto de resolución RIAS CCVM 2022 (MinSalud, borrador; anexo técnico) Tabla 5; GPC HTA primaria No.18 – Actualización parcial 2025 (MinSalud/IETS) Rec. 27",
+      "cita": "Tabla 5: '1'; GPC: 'Se sugiere realizar… creatinina sérica, uroanálisis y relación albuminuria/creatinuria'",
+      "cups": [
+        "907106"
+      ],
+      "estatusFuente": "proyecto+GPC",
+      "condicion": "hta"
+    },
+    {
+      "id": "hta-rac",
+      "momento": "juventud_adultez",
+      "nombre": "Relación albuminuria/creatinuria (RAC) en orina",
+      "categoria": "laboratorio",
+      "sexo": "ambos",
+      "edadMin": 18,
+      "edadMax": 59,
+      "frecuencia": {
+        "tipo": "anual"
+      },
+      "responsable": "Laboratorio",
+      "fuente": "Proyecto de resolución RIAS CCVM 2022 (MinSalud, borrador; anexo técnico) Tabla 5; GPC HTA primaria No.18 – Actualización parcial 2025 (MinSalud/IETS) Rec. 26",
+      "cita": "'1, si es positiva se debe confirmar en 2 de 3 muestras con intervalo de 1 mes'",
+      "criterio": "Anual; si positiva confirmar 2 de 3 muestras en 1 mes",
+      "cups": [
+        "903026",
+        "903876"
+      ],
+      "estatusFuente": "proyecto+GPC",
+      "condicion": "hta"
+    },
+    {
+      "id": "hta-ecg",
+      "momento": "juventud_adultez",
+      "nombre": "Electrocardiograma de 12 derivaciones",
+      "categoria": "cardiologico",
+      "sexo": "ambos",
+      "edadMin": 18,
+      "edadMax": 59,
+      "frecuencia": {
+        "tipo": "anual"
+      },
+      "responsable": "Medicina",
+      "fuente": "Proyecto de resolución RIAS CCVM 2022 (MinSalud, borrador; anexo técnico) Tabla 5; GPC HTA primaria No.18 – Actualización parcial 2025 (MinSalud/IETS) Rec. 30",
+      "cita": "Tabla 5: '1'; GPC: 'se recomienda realizar electrocardiograma de 12 derivaciones como prueba inicial para detectar lesión de órgano blanco cardíaco'",
+      "criterio": "Al diagnóstico (GPC) y anual (borrador CCVM)",
+      "cups": [
+        "895100"
+      ],
+      "estatusFuente": "proyecto+GPC",
+      "condicion": "hta"
+    },
+    {
+      "id": "hta-ecocardiograma",
+      "momento": "juventud_adultez",
+      "nombre": "Ecocardiograma transtorácico",
+      "categoria": "cardiologico",
+      "sexo": "ambos",
+      "edadMin": 18,
+      "edadMax": 59,
+      "frecuencia": {
+        "tipo": "segun_riesgo"
+      },
+      "responsable": "Cardiología / medicina interna",
+      "fuente": "Proyecto de resolución RIAS CCVM 2022 (MinSalud, borrador; anexo técnico) Tabla 5; GPC HTA primaria No.18 – Actualización parcial 2025 (MinSalud/IETS) Rec. 31",
+      "cita": "'Solicitar cuando cumple con los criterios indicados por guía… luego control 6 o 24 meses según criterio médico'",
+      "criterio": "ECG anormal, hallazgos clínicos o alto riesgo CV",
+      "cups": [
+        "881202"
+      ],
+      "estatusFuente": "proyecto+GPC",
+      "condicion": "hta"
+    },
+    {
+      "id": "hta-oftalmologia",
+      "momento": "juventud_adultez",
+      "nombre": "Valoración por oftalmología (fondo de ojo)",
+      "categoria": "organo_blanco",
+      "sexo": "ambos",
+      "edadMin": 18,
+      "edadMax": 59,
+      "frecuencia": {
+        "tipo": "cada_n_anios",
+        "n": 2
+      },
+      "responsable": "Oftalmología",
+      "fuente": "Proyecto de resolución RIAS CCVM 2022 (MinSalud, borrador; anexo técnico) Tabla 5; GPC HTA primaria No.18 – Actualización parcial 2025 (MinSalud/IETS) Rec. 38",
+      "cita": "CCVM: 'Cada 2 años'. GPC 2025: 'Se sugiere realizar un control una vez al año por oftalmología en pacientes con hipertensión arterial controlada'",
+      "criterio": "DISCREPANCIA: CCVM cada 2 años vs GPC 2025 anual",
+      "cups": [
+        "890276",
+        "890376"
+      ],
+      "estatusFuente": "proyecto+GPC",
+      "condicion": "hta"
+    },
+    {
+      "id": "hta-riesgo-cv",
+      "momento": "juventud_adultez",
+      "nombre": "Evaluación del riesgo cardiovascular (SCORE2-PURE)",
+      "categoria": "riesgo_cardiometabolico",
+      "sexo": "ambos",
+      "edadMin": 18,
+      "edadMax": 59,
+      "frecuencia": {
+        "tipo": "anual"
+      },
+      "responsable": "Medicina",
+      "fuente": "GPC HTA primaria No.18 – Actualización parcial 2025 (MinSalud/IETS) Rec. 40 y 59",
+      "cita": "'Se sugiere realizar evaluación anual del riesgo cardiovascular en todas las personas adultas con hipertensión arterial, o antes si ocurre cualquier cambio clínico relevante'",
+      "estatusFuente": "GPC",
+      "condicion": "hta"
+    },
+    {
+      "id": "hta-medicina-interna",
+      "momento": "juventud_adultez",
+      "nombre": "Valoración por medicina interna (HTA controlada seguida por MG/MF)",
+      "categoria": "control",
+      "sexo": "ambos",
+      "edadMin": 18,
+      "edadMax": 59,
+      "frecuencia": {
+        "tipo": "anual"
+      },
+      "responsable": "Medicina interna",
+      "fuente": "GPC HTA primaria No.18 – Actualización parcial 2025 (MinSalud/IETS) Rec. 60",
+      "cita": "'se debe realizar una remisión anual a la especialidad de medicina interna en pacientes con HTA controlada para valoración global'",
+      "criterio": "Riesgo CV bajo/moderado seguido por medicina general o familiar",
+      "estatusFuente": "GPC",
+      "condicion": "hta"
+    },
+    {
+      "id": "hta-paraclinicos-iniciales",
+      "momento": "juventud_adultez",
+      "nombre": "Paraclínicos iniciales al diagnóstico de HTA",
+      "categoria": "laboratorio",
+      "sexo": "ambos",
+      "edadMin": 18,
+      "edadMax": 59,
+      "frecuencia": {
+        "tipo": "unica"
+      },
+      "responsable": "Medicina",
+      "fuente": "GPC HTA primaria No.18 – Actualización parcial 2025 (MinSalud/IETS) Rec. 18a",
+      "cita": "'Glicemia pre-poscarga o HbA1c; lípidos séricos…; sodio y potasio, hemoglobina y/o hematocrito, calcio iónico, TSH, ácido úrico; creatinina y TFGe; uroanálisis y RAC; ECG de 12 derivaciones; aldosterona y renina plasmática'",
+      "criterio": "Una vez al diagnóstico, independiente del riesgo",
+      "estatusFuente": "GPC",
+      "condicion": "hta"
+    },
+    {
+      "id": "hta-mapa",
+      "momento": "juventud_adultez",
+      "nombre": "Monitoreo ambulatorio de presión arterial (MAPA)",
+      "categoria": "control",
+      "sexo": "ambos",
+      "edadMin": 18,
+      "edadMax": 59,
+      "frecuencia": {
+        "tipo": "segun_riesgo"
+      },
+      "responsable": "Medicina",
+      "fuente": "GPC HTA primaria No.18 – Actualización parcial 2025 (MinSalud/IETS) Rec. 18b",
+      "cita": "'en pacientes con HTA y riesgo cardiovascular moderado o de mayor riesgo, evaluar la curva de monitoria PA en MAPA'",
+      "criterio": "Riesgo CV moderado o mayor",
+      "estatusFuente": "GPC",
+      "condicion": "hta"
+    },
+    {
+      "id": "hta-itb",
+      "momento": "juventud_adultez",
+      "nombre": "Índice tobillo-brazo",
+      "categoria": "organo_blanco",
+      "sexo": "ambos",
+      "edadMin": 18,
+      "edadMax": 59,
+      "frecuencia": {
+        "tipo": "segun_riesgo"
+      },
+      "responsable": "Medicina",
+      "fuente": "GPC HTA primaria No.18 – Actualización parcial 2025 (MinSalud/IETS) Rec. 33",
+      "cita": "'se sugiere realizar la medición del índice tobillo-brazo (ITB) cuando esté disponible'",
+      "criterio": "Si disponible; sugerido con riesgo CV moderado-alto",
+      "estatusFuente": "GPC",
+      "condicion": "hta"
+    },
+    {
+      "id": "hta-cognitivo",
+      "momento": "juventud_adultez",
+      "nombre": "Tamizaje cognitivo (MoCA, MMSE, CATest)",
+      "categoria": "organo_blanco",
+      "sexo": "ambos",
+      "edadMin": 18,
+      "edadMax": 59,
+      "frecuencia": {
+        "tipo": "segun_riesgo"
+      },
+      "responsable": "Medicina",
+      "fuente": "GPC HTA primaria No.18 – Actualización parcial 2025 (MinSalud/IETS) Rec. 37",
+      "cita": "'Se recomienda realizar tamizaje cognitivo periódico en adultos con hipertensión arterial primaria asintomática'",
+      "criterio": "Periódico, intervalo no definido",
+      "estatusFuente": "GPC",
+      "condicion": "hta"
+    },
+    {
+      "id": "hta-farmaceutica",
+      "momento": "juventud_adultez",
+      "nombre": "Consulta de atención farmacéutica",
+      "categoria": "control",
+      "sexo": "ambos",
+      "edadMin": 18,
+      "edadMax": 59,
+      "frecuencia": {
+        "tipo": "unica"
+      },
+      "responsable": "Química farmacéutica",
+      "fuente": "GPC HTA primaria No.18 – Actualización parcial 2025 (MinSalud/IETS) Rec. 22",
+      "cita": "'se recomienda tener una consulta de atención farmacéutica'",
+      "estatusFuente": "GPC",
+      "condicion": "hta"
+    },
+    {
+      "id": "hta-odontologia",
+      "momento": "juventud_adultez",
+      "nombre": "Valoración por odontología",
+      "categoria": "salud_bucal",
+      "sexo": "ambos",
+      "edadMin": 18,
+      "edadMax": 59,
+      "frecuencia": {
+        "tipo": "anual"
+      },
+      "responsable": "Odontología",
+      "fuente": "Proyecto de resolución RIAS CCVM 2022 (MinSalud, borrador; anexo técnico) Tabla 5",
+      "cita": "'se les debe realizar la revisión de las estructuras bucales y su respectiva derivación hacia la atención en salud bucal'",
+      "cups": [
+        "890203",
+        "890303"
+      ],
+      "estatusFuente": "proyecto",
+      "condicion": "hta"
+    },
+    {
+      "id": "pa-elevada-control",
+      "momento": "juventud_adultez",
+      "nombre": "Medición de presión arterial en consultorio + automonitoreo",
+      "categoria": "control",
+      "sexo": "ambos",
+      "edadMin": 18,
+      "edadMax": 59,
+      "frecuencia": {
+        "tipo": "cada_n_meses",
+        "n": 3
+      },
+      "responsable": "Medicina o enfermería",
+      "fuente": "GPC HTA primaria No.18 – Actualización parcial 2025 (MinSalud/IETS) Rec. 10",
+      "cita": "'Se sugiere realizar la medición de la presión arterial en consultorio cada 3 meses y complementar… con automonitoreo al menos 2 veces por semana'",
+      "criterio": "PA 120–129/70–79 mmHg con alto o muy alto riesgo CV",
+      "cups": [
+        "895004"
+      ],
+      "estatusFuente": "GPC",
+      "condicion": "pa_elevada"
+    },
+    {
+      "id": "obe-antropometria",
+      "momento": "juventud_adultez",
+      "nombre": "Medición de IMC y circunferencia de cintura",
+      "categoria": "control",
+      "sexo": "ambos",
+      "edadMin": 18,
+      "edadMax": 59,
+      "frecuencia": {
+        "tipo": "segun_riesgo"
+      },
+      "responsable": "Medicina o enfermería",
+      "fuente": "GPC sobrepeso y obesidad adultos No.52 (2016) recs. 1-3",
+      "cita": "'Es necesario efectuar en cada consulta de atención primaria la medición y registro del IMC… y de la circunferencia de cintura'; obesidad abdominal hombres ≥90 cm",
+      "criterio": "En cada consulta",
+      "estatusFuente": "GPC",
+      "condicion": "obesidad"
+    },
+    {
+      "id": "obe-lab-inicial",
+      "momento": "juventud_adultez",
+      "nombre": "Evaluación complementaria inicial: glucosa de ayuno, perfil lipídico, hemograma, creatinina, transaminasas",
+      "categoria": "laboratorio",
+      "sexo": "ambos",
+      "edadMin": 18,
+      "edadMax": 59,
+      "frecuencia": {
+        "tipo": "unica"
+      },
+      "responsable": "Medicina",
+      "fuente": "GPC No.52 (2016) p.51 y rec. 5",
+      "cita": "'Es necesario como mínimo en una evaluación complementaria la determinación de glucosa de ayuno, perfil lipídico…, hemograma, creatinina, y transaminasas'",
+      "criterio": "Al diagnóstico; repetición no definida por la guía",
+      "estatusFuente": "GPC",
+      "condicion": "obesidad"
+    },
+    {
+      "id": "obe-nutricion",
+      "momento": "juventud_adultez",
+      "nombre": "Valoración y manejo nutricional",
+      "categoria": "control",
+      "sexo": "ambos",
+      "edadMin": 18,
+      "edadMax": 59,
+      "frecuencia": {
+        "tipo": "segun_riesgo"
+      },
+      "responsable": "Nutrición y dietética",
+      "fuente": "GPC No.52 (2016) rec. 30",
+      "cita": "'Los pacientes con diagnóstico de sobrepeso u obesidad deben ser remitidos a valoración y manejo nutricional, en el marco de un programa de atención integral'",
+      "criterio": "Desde el diagnóstico; frecuencia no definida",
+      "cups": [
+        "890206",
+        "890306"
+      ],
+      "estatusFuente": "GPC",
+      "condicion": "obesidad"
+    },
+    {
+      "id": "obe-multicomponente",
+      "momento": "juventud_adultez",
+      "nombre": "Programa multicomponente (nutrición, actividad física, psicología); meta ≥5% en 6–12 meses",
+      "categoria": "control",
+      "sexo": "ambos",
+      "edadMin": 18,
+      "edadMax": 59,
+      "frecuencia": {
+        "tipo": "segun_riesgo"
+      },
+      "responsable": "Equipo interdisciplinario",
+      "fuente": "GPC No.52 (2016) recs. 23-24, 32",
+      "cita": "'reducción de al menos un 5% del peso basal en un periodo de 6 a 12 meses'",
+      "criterio": "Largo plazo",
+      "estatusFuente": "GPC",
+      "condicion": "obesidad"
+    },
+    {
+      "id": "obe-influenza",
+      "momento": "juventud_adultez",
+      "nombre": "Vacuna de influenza en obesidad mórbida",
+      "categoria": "vacunacion",
+      "sexo": "ambos",
+      "edadMin": 18,
+      "edadMax": 59,
+      "frecuencia": {
+        "tipo": "anual"
+      },
+      "responsable": "Enfermería",
+      "fuente": "Lineamientos técnicos vacunación influenza estacional cepa sur 2025 (MinSalud) num. 2.5",
+      "cita": "'Se vacunará a todo usuario cuyo índice de Masa Corporal (IMC) sea igual o mayor a 40'",
+      "criterio": "IMC ≥40",
+      "estatusFuente": "lineamiento",
+      "condicion": "obesidad"
+    },
+    {
+      "id": "pre-control-glucemico",
+      "momento": "juventud_adultez",
+      "nombre": "Control con HbA1c o glucosa en ayunas o PTOG",
+      "categoria": "laboratorio",
+      "sexo": "ambos",
+      "edadMin": 18,
+      "edadMax": 59,
+      "frecuencia": {
+        "tipo": "anual"
+      },
+      "responsable": "Medicina / laboratorio",
+      "fuente": "Proyecto de resolución RIAS CCVM 2022 (MinSalud, borrador; anexo técnico) num. 5.1.2.6 y Tabla 3",
+      "cita": "'En prediabetes, el manejo farmacológico según este indicado en GPC. Control anual o antes según criterio médico'",
+      "criterio": "Anual o antes según criterio médico (borrador)",
+      "cups": [
+        "903426",
+        "903427",
+        "903841",
+        "903842"
+      ],
+      "estatusFuente": "proyecto",
+      "condicion": "prediabetes"
+    },
+    {
+      "id": "pre-programa",
+      "momento": "juventud_adultez",
+      "nombre": "Inclusión en programa de prevención de DM2 y educación en estilos de vida",
+      "categoria": "educacion",
+      "sexo": "ambos",
+      "edadMin": 18,
+      "edadMax": 59,
+      "frecuencia": {
+        "tipo": "segun_riesgo"
+      },
+      "responsable": "Equipo de salud",
+      "fuente": "GPC DM2 GPC-2015-51 (MinSalud) puntos de buena práctica",
+      "cita": "'se recomienda establecer la presencia de categorías con riesgo aumentado de diabetes (prediabetes)*, para incluirlas en programas de prevención de DMT2'",
+      "criterio": "Glucemia ayuno 100–125 mg/dL o PTOG 2h 140–199 mg/dL",
+      "estatusFuente": "GPC",
+      "condicion": "prediabetes"
+    },
+    {
+      "id": "pre-educacion",
+      "momento": "juventud_adultez",
+      "nombre": "Educación individual/grupal en salud",
+      "categoria": "educacion",
+      "sexo": "ambos",
+      "edadMin": 18,
+      "edadMax": 59,
+      "frecuencia": {
+        "tipo": "segun_riesgo"
+      },
+      "responsable": "Equipo de salud",
+      "fuente": "Proyecto de resolución RIAS CCVM 2022 (MinSalud, borrador; anexo técnico) Tabla 3",
+      "cita": "'Mínimo 1 ciclo (3 sesiones)'",
+      "cups": [
+        "9901",
+        "9902"
+      ],
+      "estatusFuente": "proyecto",
+      "condicion": "prediabetes"
+    },
+    {
+      "id": "dm-findrisc-negativo",
+      "momento": "juventud_adultez",
+      "nombre": "Repetir tamización FINDRISC si puntaje <12",
+      "categoria": "riesgo_cardiometabolico",
+      "sexo": "ambos",
+      "edadMin": 18,
+      "edadMax": 59,
+      "frecuencia": {
+        "tipo": "cada_n_anios",
+        "n": 3
+      },
+      "responsable": "Medicina",
+      "fuente": "GPC DM2 GPC-2015-51 rec. 1 y puntos de buena práctica",
+      "cita": "'A las personas con puntaje < 12 en el FINDRISC se les debe instruir… y de hacerse de nuevo tamización a los tres años'; con ≥12 hacer glucemia plasmática en ayunas",
+      "criterio": "FINDRISC <12 (punto de corte 12)",
+      "estatusFuente": "GPC",
+      "condicion": "riesgo_dm"
+    }
+  ]
+}
